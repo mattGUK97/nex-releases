@@ -18,7 +18,7 @@ with artwork that takes centre stage and an interface built around watching.
 
 </div>
 
-[![Nex Home, with featured artwork and Continue Watching](docs/images/nex-home.webp)](https://nex.mattgtv.co.uk/)
+[![Nex Home, with a full-screen featured title and Continue Watching](docs/images/nex-home.webp)](https://nex.mattgtv.co.uk/)
 
 <p align="center"><em>The real Nex interface. Your library supplies the stories; Nex sets the scene.</em></p>
 
@@ -61,9 +61,12 @@ The public packages are test releases under active development. Hardware decodin
     <td width="50%" align="center"><strong>Movies</strong><br><br><a href="docs/images/nex-movies.webp"><img src="docs/images/nex-movies.webp" alt="Nex Movies catalogue with original film artwork" width="100%"></a></td>
     <td width="50%" align="center"><strong>TV Shows</strong><br><br><a href="docs/images/nex-shows.webp"><img src="docs/images/nex-shows.webp" alt="Nex TV Shows catalogue with title artwork" width="100%"></a></td>
   </tr>
+  <tr>
+    <td colspan="2" align="center"><strong>More Info</strong><br><br><a href="docs/images/nex-details.webp"><img src="docs/images/nex-details.webp" alt="Nex More Info page for Dune: Part Two with ratings, cast and details" width="100%"></a></td>
+  </tr>
 </table>
 
-These are captures of Nex, rather than invented interface mockups. Profile photos have been replaced for privacy. Artwork, viewing progress, metadata and seasonal decoration depend on your library, profile and date. Select a screenshot to see it at full size.
+These are real captures of the Nex Windows app (version 0.7.7), rather than invented interface mockups. The profile photo has been blurred for privacy. Artwork, viewing progress and metadata depend on your library and profile. Select a screenshot to see it at full size.
 
 ## Choose your experience
 

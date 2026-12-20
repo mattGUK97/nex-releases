@@ -28,6 +28,10 @@ Rediscover the films you love, pick up an episode where you left off, and find s
 
 **Nex is a viewing client for your existing media server.** Plex or Jellyfin continues to manage your media, accounts and library permissions. Nex does not include films or television programmes, and the Nex website is a showcase rather than a public streaming service.
 
+<p align="center"><a href="docs/media/nex-intro-2026-12.mp4"><img src="docs/images/nex-intro-2026-12.webp" alt="The Nex opening: glass shards tumble in and lock together into the Nex logo" width="720"></a></p>
+
+<p align="center"><em>Every Nex app now opens with this intro. <a href="docs/media/nex-intro-2026-12.mp4">Watch it with sound</a>.</em></p>
+
 This repository is the official home for **Nex downloads, release notes and user guidance**. Application development source is not hosted here.
 
 ## Download Nex
